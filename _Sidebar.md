@@ -5,7 +5,7 @@
 #### Class Diagram
 * [Class Diagram](Class-Diagram)
 * [Glosary](Class-Diagram#glosary)
-* [Entities and Basic Postman Calls]
+* [Entities and Basic Postman Calls](Entities-and-Basic-Postman-Calls)
 
 ----------
 
