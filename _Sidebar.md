@@ -1,13 +1,11 @@
 #### Home
 * [Home](Home)
-* [Iteración 2](Iteración-2)
 ----------
 
-#### Diagrama de Clases
-* [Diagramas de Clases - Individual](Diagramas-de-Clases-‐-Individual)
-* [Diagrama de Clases - Unificado](Diagrama-de-clase-unificado)
-* [Glosario](Diagrama-de-clase-unificado#glosario)
-* [Modelo con representaciones básica y detallada](Modelo-de-representaciones-básica-y-detallada)
+#### Class Diagram
+* [Class Diagram]()
+* [Glosary]()
+* [Basic and Detailed representation Model]()
 ----------
 
 #### Retrospectivas
