@@ -1,6 +1,6 @@
 # Class Diagram
 
-![image](https://github.com/user-attachments/assets/4f4d4567-74fe-4e2e-991d-bd72a988c10d)
+![image](https://github.com/user-attachments/assets/4f7047a8-081b-4f6d-a9f6-95c999afdbce)
 
 # Glosary
 | Concept           | Description                               | Observation                  |
