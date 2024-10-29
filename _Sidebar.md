@@ -3,8 +3,8 @@
 ----------
 
 #### Class Diagram
-* [Class Diagram]()
-* [Glosary]()
+* [Class Diagram](Class-Diagram)
+* [Glosary](Class-Diagram#glosary)
 * [Basic and Detailed representation Model]()
 ----------
 
