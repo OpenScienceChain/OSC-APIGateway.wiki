@@ -37,4 +37,4 @@
 ## Organization-Artifact Relationship
 * **POST** Add an Artifact to an Organization
 * **GET** Get an Artifact in an Organization
-* **GET** Get All Artifacts (From all organizations)
+* **GET** Get All Artifacts from one single Organization
