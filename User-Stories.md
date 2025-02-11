@@ -11,4 +11,6 @@
 |US007| Get all artifacts of the organization | PI |
 |US008| Get all artifacts of the organization | User |
 |US009| Create one user within the organization| PI |
+|US006| Read one Artifact | N/A |
+|US007| Get all artifacts of the organization | N/A |
 
