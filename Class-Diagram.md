@@ -1,6 +1,8 @@
 # Class Diagram
 
-![ClassDiagram](https://github.com/user-attachments/assets/4bf7c34f-24f2-46a4-9189-c4e7e77e728f)
+![Untitled diagram-2025-02-14-232307](https://github.com/user-attachments/assets/93849f37-5c8a-4b93-bd5e-4d424354f005)
+
+Digram designed in: https://www.mermaidchart.com/app/projects/b709b985-5007-4433-afa1-45d67830ecf5/diagrams/fc437d47-fb89-442f-848b-da81baa06d70/version/v0.1/edit
 
 
 # Glosary
