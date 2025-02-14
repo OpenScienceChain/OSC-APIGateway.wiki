@@ -26,6 +26,15 @@
 * **GET** Get an Artifact
 * **GET** Get all Artifacts
 * **PUT** Update an Artifact
+* **DELETE** Update an Artifact
+
+
+## Workflow
+* **POST** Create an Workflow
+* **GET** Get an Workflow
+* **GET** Get all Workflow
+* **PUT** Update an Workflow
+* **DELETE** Update an Workflow
 
 
 ## Organization-User Relationship
@@ -38,3 +47,12 @@
 * **POST** Add an Artifact to an Organization
 * **GET** Get an Artifact in an Organization
 * **GET** Get All Artifacts from one single Organization
+* **DELETE** Remove Artifact from Organization
+
+## Organization-Workflow Relationship
+* **POST** Add an Workflow to an Organization
+* **GET** Get an Workflow in an Organization
+* **GET** Get All Workflow from one single Organization
+* **DELETE** Remove Workflow from Organization
+
+
