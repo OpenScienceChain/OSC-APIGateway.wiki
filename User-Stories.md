@@ -2,6 +2,7 @@
 
 | US Identifier | Name | Agent Role |
 | ------------- | ------------- |------------- |
+|US000| Explore the landing Page | N/A |
 |US001| Log in as a PI of the organization| PI |
 |US002| Log in as a User of the organization| User |
 |US003| Contribute one Artifact | PI |
