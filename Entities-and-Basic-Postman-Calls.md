@@ -23,6 +23,12 @@
 
 ## Artifact
 * **POST** Create an Artifact
+** The title of a new artifact can't be empty, and needs to have at least 3 characters.
+** The description of an artifact needs to have at least 200 characters.
+** The id of an artifact needs to be a uuid.
+** The body of an artifact needs to be a JSON body.
+** The keywords array can be at most 200 characters in total.
+** The links array can be at most 1000 characters in total. Every link in the array needs to be validated to be an actual link.
 * **GET** Get an Artifact
 * **GET** Get all Artifacts
 * **PUT** Update an Artifact
