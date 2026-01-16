@@ -1,7 +1,7 @@
 
 # OSC-IS Component Architecture
 ## Overview
-<img width="1731" height="700" alt="OSC-IS_Components_BC_Integration drawio" src="https://github.com/user-attachments/assets/39245b61-1725-44f9-9bb7-7045b780566d" />
+
 
 
 
@@ -10,7 +10,7 @@
 
 The Open Science Chain Information System (OSC-IS) is a hybrid application that combines traditional web application patterns with blockchain technology to provide immutable artifact tracking and verification. This document describes the component architecture and the interactions between system components.
 
-![Component Diagram](./diagrams/component-diagram.png)
+<img width="1731" height="700" alt="OSC-IS_Components_BC_Integration drawio" src="https://github.com/user-attachments/assets/39245b61-1725-44f9-9bb7-7045b780566d" />
 
 ---
 
